@@ -206,7 +206,7 @@ export default function App() {
         </div>
       </nav>
 
-      {supportOpen && <SupportDialog onClose={() => setSupportOpen(false)} appName='7700 Aircraft Alert' appLogo={appIcon} appId='7700-Aircraft-Alert' appVersion={appVersion || '1.2.0'} openExternal={bridge.openExternal} sendFeedback={bridge.sendFeedback}
+      {supportOpen && <SupportDialog onClose={() => setSupportOpen(false)} appName='7700 Aircraft Alert' appLogo={appIcon} appId='7700-Aircraft-Alert' appVersion={appVersion || '1.2.1'} openExternal={bridge.openExternal} sendFeedback={bridge.sendFeedback}
         updateStatus={updateBusy ? 'Checking for updates...' : updateError || (versionStatus === 'current' ? 'Up to date' : versionStatus === 'outdated' ? `Version ${latestVersion} available` : 'Updates not checked')}
         updateBusy={updateBusy} updateAvailable={versionStatus === 'outdated' ? latestVersion : ''}
         checkForUpdates={() => versionStatus === 'outdated' ? bridge.openExternal(RELEASES_URL) : checkForUpdates()} />}

@@ -19,7 +19,7 @@ This tool is a hobbyist/enthusiast project intended for light personal use only.
 
 ## Download
 
-**[7700 Aircraft Alert V1.2.0.exe](https://github.com/AdamChesters/7700-Aircraft-Alert/releases/latest)** — portable single file for Windows 10 or later (64-bit), no installation required. Settings persist between sessions. To update, download the new file and run it in place of the old one; your settings are kept.
+**[7700 Aircraft Alert V1.2.1.exe](https://github.com/AdamChesters/7700-Aircraft-Alert/releases/latest)** — portable single file for Windows 10 or later (64-bit), no installation required. Settings persist between sessions. To update, download the new file and run it in place of the old one; your settings are kept.
 
 ## Development 
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.1
+
+- New Discord invite link in the Feedback / Support dialog (the old link had expired).
+- Remove PayPal from the support options; GitHub Sponsors and Buy Me a Coffee remain.
+- Update Electron from 44.7.0 to 44.11.5 for current Chromium and Node.js security fixes.
+- Update a bundled settings-validation dependency (fast-uri) with security fixes.
+
 ## 1.2.0
 
 - Refresh the Feedback / Support dialog: Discord, Reddit, GitHub, LinkedIn and AdamCh.com buttons, "Check for updates" and "Feedback form" side by side, and updated support text.
